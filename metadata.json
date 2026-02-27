@@ -1,0 +1,5 @@
+{
+  "name": "MerchantFirst (自營訂單系統)",
+  "description": "A merchant-centric order management system (MVP) that allows restaurants to manage their own orders, delivery integration, and profits without high platform commissions.",
+  "requestFramePermissions": []
+}
